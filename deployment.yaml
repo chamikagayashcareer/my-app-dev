@@ -77,7 +77,3 @@ spec:
       port: 80
       targetPort: 3000
       protocol: TCP
-  template:
-    spec:
-      containers:
-        - image: chamikagayashan99/my-app:sha-ad71207
