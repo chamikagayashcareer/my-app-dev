@@ -24,7 +24,7 @@ spec:
       containers:
         - name: my-app
           # Updated by CI/CD workflow with immutable image tag (e.g., <dockerhub-user>/my-app:sha-1a2b3c4)
-          image: chamikagayashan99/my-app:sha-ad71207
+          image: chamikagayashan99/my-app:sha-feaf673
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
@@ -80,4 +80,4 @@ spec:
   template:
     spec:
       containers:
-        - image: chamikagayashan99/my-app:sha-ad71207
+        - image: chamikagayashan99/my-app:sha-feaf673
