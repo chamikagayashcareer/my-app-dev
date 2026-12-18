@@ -15,7 +15,7 @@ spec:
       containers:
         - name: my-app
           # Updated by CI/CD workflow with immutable image tag (e.g., <dockerhub-user>/my-app:sha-1a2b3c4)
-          image: chamikagayashan99/my-app:latest
+          image: chamikagayashan99/my-app:sha-9bb0b86
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3000
