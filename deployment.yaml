@@ -31,20 +31,3 @@ spec:
             limits:
               cpu: "500m"
               memory: "512Mi"
----
-apiVersion: v1
-kind: Service
-metadata:
-  name: my-app
-  namespace: default
-  labels:
-    app: my-app
-spec:
-  type: ClusterIP
-  selector:
-    app: my-app
-  ports:
-    - name: http
-      port: 80
-      targetPort: 3000
-      protocol: TCP
